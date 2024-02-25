@@ -14,10 +14,41 @@ settings:
   # How often should we save the cache and clear invalid player cache? (In minutes)
   cache_interval: 20
 
+# World Settings
+# The world below is an example, if you have a world that you want to regenerate certain blocks on
+# Feel free to add it below by using the example's format!
+worlds:
+  example_world:
+    replant_sapling: true
+    list:
+      - COAL_ORE
+      - DEEPSLATE_COAL_ORE
+      - IRON_ORE
+      - DEEPSLATE_IRON_ORE
+      - COPPER_ORE
+      - DEEPSLATE_COPPER_ORE
+      - GOLD_ORE
+      - DEEPSLATE_GOLD_ORE
+      - REDSTONE_ORE
+      - DEEPSLATE_REDSTONE_ORE
+      - EMERALD_ORE
+      - DEEPSLATE_EMERALD_ORE
+      - LAPIS_ORE
+      - DEEPSLATE_LAPIS_ORE
+      - DIAMOND_ORE
+      - DEEPSLATE_DIAMOND_ORE
+      - NETHER_GOLD_ORE
+      - NETHER_QUARTZ_ORE
+
+# Region Settings
+# In this section any regions that you set in-game will show up here
+regions: ''
+
 # Regeneration Settings
 regeneration_settings:
 
   # How often should we process the queued chunks? (In minutes)
+  # NOTE: The minimum allowed value is 15 minutes, You can not set this to a lower value to avoid issues.
   interval: 15
 
   # How many chunks should be regenerated at the same time?
@@ -56,33 +87,4 @@ regeneration_settings:
   # This can help prevent players suffocating in cases where regeneration occurs and the player is inside the chunk
   cancel_suffocation_inside_queued_chunks: true
 
-# World Settings
-# The world below is an example, if you have a world that you want to regenerate certain blocks on
-# Feel free to add it below by using the example's format!
-worlds:
-  example_world:
-    replant_sapling: true
-    list:
-      - COAL_ORE
-      - DEEPSLATE_COAL_ORE
-      - IRON_ORE
-      - DEEPSLATE_IRON_ORE
-      - COPPER_ORE
-      - DEEPSLATE_COPPER_ORE
-      - GOLD_ORE
-      - DEEPSLATE_GOLD_ORE
-      - REDSTONE_ORE
-      - DEEPSLATE_REDSTONE_ORE
-      - EMERALD_ORE
-      - DEEPSLATE_EMERALD_ORE
-      - LAPIS_ORE
-      - DEEPSLATE_LAPIS_ORE
-      - DIAMOND_ORE
-      - DEEPSLATE_DIAMOND_ORE
-      - NETHER_GOLD_ORE
-      - NETHER_QUARTZ_ORE
-
-# Region Settings
-# In this section any regions that you set in-game will show up here
-regions: ''
 ```
