@@ -70,6 +70,9 @@ regeneration_settings:
   # Unless this configured amount of minutes have passed
   sapling_replant_time: 5
 
+  # Should the block handler ignore exploded blocks?
+  ignore_exploded_blocks: false
+
   # Should the block handler ignore placed and broken blocks by players on creative mode?
   # Enabling this will allow you or your staff to be able to place or break regeneration blocks
   # Without preventing the action or adding them to the regeneration queue
@@ -86,5 +89,12 @@ regeneration_settings:
   # Should suffocation damage be cancelled inside queued chunks?
   # This can help prevent players suffocating in cases where regeneration occurs and the player is inside the chunk
   cancel_suffocation_inside_queued_chunks: true
+
+# Compatibility Settings
+# Current hooks: GriefPrevention, TownyAdvanced
+compatibility_settings:
+
+  # Should we not regenerate broken blocks inside claimed areas?
+  ignore_claimed_areas: false
 
 ```
