@@ -39,6 +39,7 @@ worlds:
       - DEEPSLATE_DIAMOND_ORE
       - NETHER_GOLD_ORE
       - NETHER_QUARTZ_ORE
+      - HEAVY_CORE
 
 # Region Settings
 # In this section any regions that you set in-game will show up here
@@ -91,8 +92,11 @@ regeneration_settings:
   cancel_suffocation_inside_queued_chunks: true
 
 # Compatibility Settings
-# Current hooks: GriefPrevention, TownyAdvanced
+# Current hooks: GriefPrevention, TownyAdvanced, PlaceHolderAPI
 compatibility_settings:
+
+  # Sets the format of the remaining time, This is for PlaceHolderAPI
+  reset_format: '%minutes% minutes %seconds% seconds'
 
   # Should we not regenerate broken blocks inside claimed areas?
   ignore_claimed_areas: false
